@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,60:141414,100:b8913a&height=180&section=header&text=Leandro%20Teodoro&fontColor=f2f1ed&fontSize=46&fontAlignY=38&desc=Conectar%20ideias%20que%20parecem%20distantes%20%C3%A9%20onde%20as%20melhores%20solu%C3%A7%C3%B5es%20aparecem.&descAlignY=60&descSize=14" width="100%" alt="Leandro Teodoro"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=E2C275&center=true&vCenter=true&width=560&lines=Futuro+Engenheiro+de+IA;Estudante+na+Unisagrado+(2024-2028);Membro+da+LOT+%C2%B7+equipe+bootstrapping;Python+%C2%B7+FastAPI+%C2%B7+React" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=E2C275&center=true&vCenter=true&width=560&lines=Futuro+Engenheiro+de+IA;Estudante+na+Unisagrado+(2024-2028);Membro+da+Cloud+Bootstrapping;Python+%C2%B7+FastAPI+%C2%B7+React" alt="Typing SVG" />
 
 <br/>
 
@@ -17,13 +17,13 @@
 
 ## Sobre mim
 
-Desenvolvedor em formação e membro da **LOT**, uma equipe bootstrapping que constrói produtos com inteligência artificial.
+Desenvolvedor em formação e membro da **Cloud Bootstrapping**, uma equipe que constrói produtos com inteligência artificial do zero, sem investimento externo.
 
-Quero construir inteligências artificiais que resolvem problemas reais de pessoas e empresas. Na LOT já aplico isso na prática, criando produtos de verdade com a equipe. Cada projeto me aproxima da Engenharia de IA.
+Quero construir inteligências artificiais que resolvem problemas reais de pessoas e empresas. Na Cloud Bootstrapping já aplico isso na prática, criando produtos de verdade com a equipe. Cada projeto me aproxima da Engenharia de IA.
 
 | | |
 |---|---|
-| **Agora** | Graduação na Unisagrado e produtos da LOT |
+| **Agora** | Graduação na Unisagrado e produtos da Cloud Bootstrapping |
 | **2028** | Conclusão da graduação na Unisagrado |
 | **Meta** | Engenheiro de IA criando sistemas inteligentes em escala |
 
@@ -88,7 +88,7 @@ Web e design
 | **2022** | **Primeiras linhas em Python.** Comecei a programar com as aulas de Python do Gustavo Guanabara, no canal Curso em Vídeo. |
 | **2023** | **Sistemas de Informação na FGP.** Aprendi lógica de programação, banco de dados, SQL, HTML, CSS e Figma. |
 | **2024** | **Unisagrado.** Tranquei a FGP para entrar na Unisagrado, onde sigo até hoje, com conclusão prevista para 2028. |
-| **2026** | **Foco em Engenharia de IA.** Concentro meus estudos na Engenharia de IA e aplico o que aprendo nos projetos da LOT. |
+| **2026** | **Foco em Engenharia de IA.** Concentro meus estudos na Engenharia de IA e aplico o que aprendo nos projetos da Cloud Bootstrapping. |
 
 ---
 
